@@ -69,6 +69,15 @@ const projects = [
     stack: ["Azure", "VM", "Docker", "Terraform", "GitHub Actions"],
     icon: Cloud,
   },
+  {
+    number: "06",
+    category: "CLOUD INFRASTRUCTURE",
+    title: "Hajime-labs-infra",
+    description:
+      "Designed and deployed an application infrastructure using Terraform, VPC networking,Subnets, load balancing, RDS.",
+    stack: ["AWS", "EC2", "Terraform", "GitHub Actions"],
+    icon: Cloud,
+  },
 ];
 
 const skillGroups = [
@@ -104,6 +113,9 @@ const skillGroups = [
   },
 ];
 
+// -----------------------------------------------------------------------------------
+// Functions
+// -----------------------------------------------------------------------------------
 function Navbar() {
   const [open, setOpen] = useState(false);
 
